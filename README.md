@@ -28,7 +28,7 @@ credentials and receives the session id from the app in the `X-Session-Id` heade
 ## Dependency
 
 ```kotlin
-implementation("ai.complead:complead-signals-android:1.0.0")
+implementation("ai.complead:complead-signals-android:1.1.0")
 ```
 
 Maven Central is enough: `mavenCentral()` in the repositories.
@@ -48,10 +48,10 @@ Copy `local.properties.example` to `local.properties` (git-ignored):
 |---|---|---|
 | `bank.api.url` | Base URL of the bank backend | `http://10.0.2.2:5000` (the host machine from the emulator) |
 | `signals.key` | Your publishable key (`pk_test_...` for the sandbox) | `pk_test_...` placeholder |
-| `signals.region` | `SANDBOX` for `pk_test_` keys, `TR` or `EU` for `pk_live_` keys | `SANDBOX` |
+| `signals.region` | `SANDBOX` for `pk_test_` keys, `DEFAULT` or `EU` for `pk_live_` keys | `SANDBOX` |
 
 All three end up in `BuildConfig` (`BANK_API_URL`, `SIGNALS_KEY`, `SIGNALS_REGION`). `BankApplication` passes the
-region to `CompleadSignals.init`; the default `SANDBOX` belongs to `pk_test_` keys, so set `signals.region` to `TR` or
+region to `CompleadSignals.init`; the default `SANDBOX` belongs to `pk_test_` keys, so set `signals.region` to `DEFAULT` or
 `EU` when you use a `pk_live_` key.
 
 Cleartext HTTP to the local backend is allowed in the debug build only (`app/src/debug`); release builds use HTTPS only.

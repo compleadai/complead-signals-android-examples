@@ -2,5 +2,5 @@
 # sdk.dir is written by Android Studio; with the command line set ANDROID_HOME instead.
 bank.api.url=http://10.0.2.2:5000
 signals.key=pk_test_...
-# SANDBOX for pk_test_ keys; TR or EU for pk_live_ keys.
+# SANDBOX for pk_test_ keys; DEFAULT or EU for pk_live_ keys.
 signals.region=SANDBOX

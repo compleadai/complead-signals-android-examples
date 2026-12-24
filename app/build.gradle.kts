@@ -44,7 +44,7 @@ kotlin {
 }
 
 dependencies {
-    implementation("ai.complead:complead-signals-android:1.0.0")
+    implementation("ai.complead:complead-signals-android:1.1.0")
     implementation("com.squareup.okhttp3:okhttp:5.5.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
 
